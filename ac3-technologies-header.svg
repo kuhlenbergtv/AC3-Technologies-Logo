@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 448" width="1600" height="448">
+  <defs>
+    <linearGradient id="chrome" x1="0.12" y1="0" x2="0.88" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.14" stop-color="#eef1f5"/>
+      <stop offset="0.34" stop-color="#aeb6c1"/>
+      <stop offset="0.50" stop-color="#59616d"/>
+      <stop offset="0.66" stop-color="#d7dde4"/>
+      <stop offset="0.84" stop-color="#8f97a2"/>
+      <stop offset="1" stop-color="#454b54"/>
+    </linearGradient>
+    <linearGradient id="platT" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfdfe"/>
+      <stop offset="0.42" stop-color="#c9ced6"/>
+      <stop offset="0.58" stop-color="#828893"/>
+      <stop offset="1" stop-color="#dfe3e9"/>
+    </linearGradient>
+    <linearGradient id="platT3" gradientUnits="userSpaceOnUse" x1="0" y1="-23" x2="0" y2="393">
+      <stop offset="0" stop-color="#fbfdfe"/>
+      <stop offset="0.42" stop-color="#c9ced6"/>
+      <stop offset="0.58" stop-color="#828893"/>
+      <stop offset="1" stop-color="#dfe3e9"/>
+    </linearGradient>
+    <linearGradient id="dfill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1c21"/>
+      <stop offset="0.55" stop-color="#0d0e11"/>
+      <stop offset="1" stop-color="#060708"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="softA" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4.5"/>
+    </filter>
+    <clipPath id="aClip"><path d="M120 96.6 L145.8 152.6 L132.9 152.6 L127.6 141.4 L112.4 141.4 L107.1 152.6 L94.2 152.6 Z M120 111.8 L125.6 133.6 L114.4 133.6 Z" clip-rule="evenodd"/></clipPath>
+    <path id="aPath" fill-rule="evenodd" d="M120 96.6 L145.8 152.6 L132.9 152.6 L127.6 141.4 L112.4 141.4 L107.1 152.6 L94.2 152.6 Z M120 111.8 L125.6 133.6 L114.4 133.6 Z"/>
+  </defs>
+  <clipPath id="dclip196_230"><polygon points="196,94.0 332.0,230 196,366.0 60.0,230"/></clipPath>
+  <polygon points="196,94.0 332.0,230 196,366.0 60.0,230" fill="none" stroke="#0a0c0f" stroke-width="10.0" stroke-linejoin="round"/>
+  <polygon points="196,94.0 332.0,230 196,366.0 60.0,230" fill="url(#dfill)" stroke="url(#chrome)" stroke-width="7.0" stroke-linejoin="round"/>
+  <g clip-path="url(#dclip196_230)">
+    <ellipse cx="152" cy="148" rx="92" ry="41" fill="#ffffff" opacity="0.15" filter="url(#soft)"/>
+    <ellipse cx="245" cy="322" rx="98" ry="44" fill="#000000" opacity="0.35" filter="url(#soft)"/>
+  </g>
+  <g transform="translate(-46.7,-22.0) scale(2.022)">
+    <use href="#aPath" fill="url(#chrome)"/>
+    <g clip-path="url(#aClip)">
+      <ellipse cx="110" cy="106" rx="30" ry="13" fill="#ffffff" opacity="0.55" filter="url(#softA)"/>
+      <rect x="78" y="120" width="84" height="9" fill="#ffffff" opacity="0.28" filter="url(#softA)" transform="rotate(-24 120 125)"/>
+      <ellipse cx="134" cy="150" rx="30" ry="10" fill="#2e333a" opacity="0.30" filter="url(#softA)"/>
+    </g>
+    <path d="M120 96.6 L145.8 152.6 L132.9 152.6 L127.6 141.4 L112.4 141.4 L107.1 152.6 L94.2 152.6 Z" fill="none" stroke="#0a0c0f" stroke-width="1.1" opacity="0.55"/>
+  </g>
+
+  <text x="400" y="304" font-family="DejaVu Serif" font-size="336" font-weight="bold" fill="url(#platT)" stroke="#101216" stroke-width="2.8">AC</text>
+  <path d="M957.00,75.95 Q957.00,66.11 966.51,63.58 Q978.65,60.37 999.00,57.50 Q1019.34,54.62 1038.70,54.62 Q1082.99,54.62 1106.70,70.46 Q1130.41,86.29 1130.41,115.82 Q1130.41,137.97 1116.79,151.75 Q1103.17,165.53 1076.92,170.29 Q1108.92,175.38 1124.67,192.11 Q1140.42,208.84 1140.42,237.88 Q1140.42,272.17 1113.26,290.46 Q1086.11,308.76 1034.60,308.76 Q1015.24,308.76 994.65,305.48 Q974.06,302.20 951.58,295.63 L951.58,241.82 L971.43,241.82 Q973.24,265.12 986.03,277.34 Q998.83,289.56 1021.47,289.56 Q1046.41,289.56 1060.03,275.70 Q1073.64,261.84 1073.64,236.41 Q1073.64,209.83 1059.45,195.39 Q1045.26,180.95 1019.17,180.95 L1008.35,180.95 L1008.35,161.27 L1016.88,161.27 Q1040.99,161.27 1053.14,150.11 Q1065.28,138.95 1065.28,116.80 Q1065.28,95.97 1053.87,84.89 Q1042.47,73.82 1021.14,73.82 Q1001.78,73.82 990.46,84.40 Q979.14,94.98 976.85,115.16 L957.00,115.16 Z" fill="url(#platT3)" stroke="#101216" stroke-width="2.8"/>
+  <text x="406" y="408" font-family="DejaVu Serif" font-size="86" letter-spacing="33" fill="url(#platT)" stroke="#101216" stroke-width="1.5">TECHNOLOGIES</text>
+</svg>
