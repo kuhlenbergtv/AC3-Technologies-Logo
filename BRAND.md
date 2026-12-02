@@ -3,10 +3,9 @@
 **Status: FINAL.** Adopted by Wallace, Dec 2, 2026. The mark went
 through four rounds (spade pip → A-cut spade → diamond) and the
 wordmark through a five-way lettering test; Wallace picked the
-**diamond + A** mark and **V3 — serif caps** lettering, then asked for
-the sharp corners at the top of the "3" to be softened — the top-left
-first, then, on his correction, the top-right — both softened in this
-final art (see "The 3" below).
+**diamond + A** mark and **V3 — serif caps** lettering. The "3" in
+this final art is the **stock DejaVu Serif Bold glyph with its sharp
+top corners kept**, at Wallace's direction (see "The 3" below).
 
 **Fleet rollout** — replacing the AC3 header across the plug-ins with
 this logo — is a **separate order**, not part of this finalization.
@@ -40,44 +39,30 @@ distributed:
 | Header | 336 | 86 | 33 |
 | Stacked | 289.16 | 80 | 19.45 |
 
-## The 3 — top corners softened
+## The 3 — sharp top corners, as drawn
 
-Wallace, Dec 2, 2026: *"Sharp corner at the top of the 3."* In DejaVu
-Serif Bold the "3" outline meets its top curve at a pointed vertex
-(font coordinates (176, 1450), where the vertical left edge meets the
-top stroke). For the final masters the "3" is **outlined to a path**
-and that vertex is replaced with a **tangent-continuous quadratic
-fillet, radius 60 font units** — a smooth radius matching the serif's
-soft terminals. The glyph's weight, advance width and ink extents are
-unchanged (verified: ink bounding box identical before/after).
+The "3" is the **stock DejaVu Serif Bold glyph**, rendered as plain
+text in both masters — sharp top corners exactly as the font draws
+them, kept at Wallace's direction (Dec 2, 2026).
 
-Wallace then corrected the location, Dec 2, 2026: *"Top right corner
-is what I meant."* The corner he meant is the **shoulder** of the
-glyph — the on-curve point at font coordinates (1088.5, 1423.5) where
-the flat top stroke runs into the descending curve of the upper bowl.
-The tangents there are already aligned, but the curvature is
-concentrated enough that the shoulder reads as a corner. It is
-softened with the same treatment: the two quadratic segments meeting
-at that point are cut back **60 font units of arc on each side** and
-rejoined with a single **tangent-continuous quadratic fillet** whose
-control point sits at the intersection of the two cut tangents. The
-top-left fillet stays as shipped — he corrected the location, he did
-not ask to revert the left. Verified by dense sampling of the outline
-in both masters: the ink bounding box is **identical before and
-after** (header: (951.58, 54.62)–(1140.42, 308.76); stacked:
-(757.35, 542.39)–(919.86, 761.09)), and the advance width is
-untouched — an outline edit changes no metrics.
+The history, so nobody re-opens it: Wallace's note *"Sharp corner at
+the top of the 3"* was first read as a defect report, and a softened
+variant was built — the glyph outlined to a path, the top-left vertex
+filleted, then, on his follow-up *"Top right corner is what I
+meant"*, the top-right shoulder filleted as well. Wallace then
+clarified the note had named a feature he wanted **kept**, not a
+defect: *"I want a sharp top corner 3."* Both softenings were
+reverted the same day; the masters went back to plain text rendering
+of the glyph (no outline, no `platT3` gradient).
 
-Because a path does not take a text element's gradient the same way,
-the "3" carries its own copy of the silver gradient
-(`platT3`, userSpaceOnUse) whose extents were **measured from the
-approved text rendering** (header: y −23…393; stacked: y 484.5…825.8)
-so the chrome lands on the glyph exactly as it did as text — interior
-shading matches the text original to ~1 unit on average. The only
-other differences from the text original are anti-aliasing edge
-effects (a path is not hinted like text) and the softened corner
-itself. The final sheet shows a before/after zoom of the top-right
-shoulder, labelled "3 — top-right corner softened".
+Verified after the revert: the header master is byte-identical to
+the V3 lettering-test file (`lettering/lettering_v3.svg`) and its
+render is **pixel-identical** to that test's render, the "3" region
+included; in the stacked master the "3" ink bounding box matches the
+outlined version's placement exactly, with differences confined to
+the glyph's own corners and text-hinting edges. The final sheet
+shows a single zoom of the "3", labelled "3 — sharp top corners, as
+drawn".
 
 ## The three forms
 
@@ -149,8 +134,8 @@ zone.
 ## File inventory (this folder)
 
 **Masters (SVG)**
-- `ac3-technologies-header.svg` — header lockup, serif V3, softened 3
-- `ac3-technologies-stacked.svg` — stacked lockup, serif V3, softened 3
+- `ac3-technologies-header.svg` — header lockup, serif V3, stock 3
+- `ac3-technologies-stacked.svg` — stacked lockup, serif V3, stock 3
 - `ac3-technologies-mark.svg` — the diamond + A alone (verbatim copy
   of the approved mark master `ac3/ac3_a.svg`)
 
@@ -168,14 +153,18 @@ zone.
 - `proofs/ac3-technologies-{header,stacked,mark}_on_light.png` — on
   cream `#F4ECDC`
 - `final_sheet.png` — the three final forms on near-black at
-  production sizes, the header and mark at actual small size, and the
-  before/after zoom of the 3's softened top-right corner
+  production sizes, the header and mark at actual small size, and a
+  zoom of the 3 labelled "3 — sharp top corners, as drawn"
 
 ## Superseded
 
-Everything before this folder is superseded: the spade rounds
-(`refined/`, `mix_*`), the "Ace Technology" wording (`nospade/`), the
-sans-serif AC3 wording (`ac3/`), the unsoftened serif lettering test
-(`lettering/`), and the stale masters an earlier pass copied into
-`final/` (removed — this set replaces them). The production set is
-built only from the masters in this folder.
+Everything before this folder is superseded as a set: the spade
+rounds (`refined/`, `mix_*`), the "Ace Technology" wording
+(`nospade/`), the sans-serif AC3 wording (`ac3/`), the serif
+lettering test round (`lettering/` — though the final header master
+is identical to its V3 file, the round itself is not the deliverable),
+the briefly-shipped softened-3 variant (repo commits e3990bb and
+ddc49e7 — reverted, do not resurrect), and the stale masters an
+earlier pass copied into `final/` (removed — this set replaces
+them). The production set is built only from the masters in this
+folder.
