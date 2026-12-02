@@ -4,7 +4,8 @@
 through four rounds (spade pip → A-cut spade → diamond) and the
 wordmark through a five-way lettering test; Wallace picked the
 **diamond + A** mark and **V3 — serif caps** lettering, then asked for
-one last fix: the sharp corner at the top of the "3", softened in this
+the sharp corners at the top of the "3" to be softened — the top-left
+first, then, on his correction, the top-right — both softened in this
 final art (see "The 3" below).
 
 **Fleet rollout** — replacing the AC3 header across the plug-ins with
@@ -39,7 +40,7 @@ distributed:
 | Header | 336 | 86 | 33 |
 | Stacked | 289.16 | 80 | 19.45 |
 
-## The 3 — corner softened
+## The 3 — top corners softened
 
 Wallace, Dec 2, 2026: *"Sharp corner at the top of the 3."* In DejaVu
 Serif Bold the "3" outline meets its top curve at a pointed vertex
@@ -50,6 +51,23 @@ fillet, radius 60 font units** — a smooth radius matching the serif's
 soft terminals. The glyph's weight, advance width and ink extents are
 unchanged (verified: ink bounding box identical before/after).
 
+Wallace then corrected the location, Dec 2, 2026: *"Top right corner
+is what I meant."* The corner he meant is the **shoulder** of the
+glyph — the on-curve point at font coordinates (1088.5, 1423.5) where
+the flat top stroke runs into the descending curve of the upper bowl.
+The tangents there are already aligned, but the curvature is
+concentrated enough that the shoulder reads as a corner. It is
+softened with the same treatment: the two quadratic segments meeting
+at that point are cut back **60 font units of arc on each side** and
+rejoined with a single **tangent-continuous quadratic fillet** whose
+control point sits at the intersection of the two cut tangents. The
+top-left fillet stays as shipped — he corrected the location, he did
+not ask to revert the left. Verified by dense sampling of the outline
+in both masters: the ink bounding box is **identical before and
+after** (header: (951.58, 54.62)–(1140.42, 308.76); stacked:
+(757.35, 542.39)–(919.86, 761.09)), and the advance width is
+untouched — an outline edit changes no metrics.
+
 Because a path does not take a text element's gradient the same way,
 the "3" carries its own copy of the silver gradient
 (`platT3`, userSpaceOnUse) whose extents were **measured from the
@@ -58,8 +76,8 @@ so the chrome lands on the glyph exactly as it did as text — interior
 shading matches the text original to ~1 unit on average. The only
 other differences from the text original are anti-aliasing edge
 effects (a path is not hinted like text) and the softened corner
-itself. The final sheet shows a before/after zoom of the corner,
-labelled "3 — corner softened".
+itself. The final sheet shows a before/after zoom of the top-right
+shoulder, labelled "3 — top-right corner softened".
 
 ## The three forms
 
@@ -151,7 +169,7 @@ zone.
   cream `#F4ECDC`
 - `final_sheet.png` — the three final forms on near-black at
   production sizes, the header and mark at actual small size, and the
-  before/after zoom of the softened 3
+  before/after zoom of the 3's softened top-right corner
 
 ## Superseded
 
